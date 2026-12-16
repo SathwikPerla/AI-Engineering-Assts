@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node src/server.js",
-    "test": "node --test test/app.test.js"
+    "test": "node --test test/app.test.js test/search.test.js"
   },
   "dependencies": {
     "@langchain/core": "^1.5.5",

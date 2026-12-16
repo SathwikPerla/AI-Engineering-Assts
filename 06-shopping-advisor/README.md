@@ -57,6 +57,7 @@ src/search.js
 src/server.js
 src/tools.js
 test/app.test.js
+test/search.test.js
 requests.sh
 .env.example
 package.json
@@ -70,10 +71,11 @@ package.json
 npm test
 ```
 
-**Live requests** need a running server and real keys:
+**Live requests** need real keys in `.env`. Use two terminals to keep evidence of the run:
 
 ```bash
-bash requests.sh | tee responses.log
+npm start 2>&1 | tee server.log        # terminal 1: server and [tool] logs
+bash requests.sh | tee responses.log   # terminal 2: requests and responses
 ```
 
 | Scenario | Expected behaviour |

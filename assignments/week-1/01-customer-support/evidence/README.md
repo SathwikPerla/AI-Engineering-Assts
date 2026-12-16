@@ -9,4 +9,12 @@
 | [`responses.log`](responses.log) | Each scenario with its request, response and status |
 | [`server.log`](server.log) | Server output |
 
-Screenshots are not yet added. AI wording varies between runs. See [how to run](../README.md#testing).
+AI wording varies between runs. See [how to run](../README.md#testing).
+
+## Screenshots
+
+Terminal captures of `responses.log`, wrapped for reading. Long answers are shortened; the log has the full text.
+
+![screenshot-1](screenshot-1.png)
+
+![screenshot-2](screenshot-2.png)

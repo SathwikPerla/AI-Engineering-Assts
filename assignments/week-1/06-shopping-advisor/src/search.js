@@ -42,7 +42,16 @@ export function createSearchTool(search, record) {
 
 const URL_PATTERN = /https?:\/\/[^\s<>\[\]"'`]+/g;
 const count = (text, char) => text.split(char).length - 1;
-const normalise = (url) => url.replace(/\/+$/, "");
+/** Compares links regardless of trailing slashes or percent-encoding. */
+function normalise(url) {
+  let decoded = url;
+  try {
+    decoded = decodeURI(url);
+  } catch {
+    // Not valid percent-encoding: compare as written.
+  }
+  return decoded.replace(/\/+$/, "");
+}
 
 /** Splits trailing punctuation, and brackets that belong to the sentence, off a matched link. */
 function trimUrl(match) {
@@ -56,10 +65,12 @@ function trimUrl(match) {
 /** Removes any link in the answer that the search tool did not actually return. */
 export function removeUnretrievedUrls(text, urls) {
   const known = new Set([...urls].map(normalise));
-  return text.replace(URL_PATTERN, (match) => {
+  const marked = text.replace(URL_PATTERN, (match) => {
     const url = trimUrl(match);
     return known.has(normalise(url)) ? match : `[unverified link removed]${match.slice(url.length)}`;
   });
+  // A markdown link whose target was removed becomes plain text.
+  return marked.replace(/\[([^\]]+)\]\(\[unverified link removed\]\)/g, "$1 (unverified link removed)");
 }
 
 /** Appends the retrieved links when the answer cites none of them. */

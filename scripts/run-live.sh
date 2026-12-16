@@ -1,16 +1,19 @@
 #!/usr/bin/env bash
 # Runs every sample request of one week against the real APIs and saves the evidence.
 # Put GEMINI_API_KEY and TAVILY_API_KEY in .env at the repository root (ignored by Git).
-# Usage: bash scripts/run-live.sh week-1
+# Usage: bash scripts/run-live.sh week-1 [assignment-folder]
+# DELAY sets the seconds between requests (default 15, for free-tier rate limits).
 cd "$(dirname "$0")/.." || exit 1
 week="${1:?Usage: bash scripts/run-live.sh week-N}"
 [ -d "assignments/$week" ] || { echo "No such week: $week"; exit 1; }
 [ -f .env ] || { echo "Create .env at the repository root first."; exit 1; }
 set -a; . ./.env; set +a
 unset PORT URL # each assignment uses its own default port
+export DELAY="${DELAY:-15}"
+only="${2:-}"
 
 failed=0
-for dir in assignments/"$week"/*/; do
+for dir in assignments/"$week"/${only:-*}/; do
   echo "=== $dir"
   (
     cd "$dir" || exit 1

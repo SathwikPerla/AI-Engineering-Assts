@@ -5,6 +5,7 @@ URL="${URL:-http://localhost:3005/expenses/chat}"
 
 failures=0
 send() { # name, JSON body, expected status
+  sleep "${DELAY:-0}" # pause between requests to stay within API rate limits
   printf '\n### %s\n%s\n' "$1" "$2"
   reply=$(curl -sS -m 120 -X POST "$URL" -H 'Content-Type: application/json' -d "$2" -w '\n%{http_code}')
   status=${reply##*$'\n'}

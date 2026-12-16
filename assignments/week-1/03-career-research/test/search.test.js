@@ -33,3 +33,10 @@ test("adds sources only when the answer cites none", () => {
   assert.match(ensureSources("No links here", urls), /Sources retrieved by search:\n- https:\/\/a\.io\/x/);
   assert.equal(ensureSources("See https://a.io/x.", urls), "See https://a.io/x.");
 });
+
+test("accepts an encoded form of a retrieved link and tidies removed ones", () => {
+  const urls = ["https://a.io/🚀-job"];
+  const encoded = "https://a.io/%F0%9F%9A%80-job";
+  assert.equal(removeUnretrievedUrls(encoded, urls), encoded);
+  assert.equal(removeUnretrievedUrls("[Job](https://made.up/x)", urls), "Job (unverified link removed)");
+});

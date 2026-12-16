@@ -1,42 +1,32 @@
 # AI Engineering Assignments
 
-Week 1 solutions: six Express backends using Gemini, LangChain and Tavily.
+Weekly assignments for the AI Engineering (GenAI) course. Each week has its own folder, and each assignment in it is a self-contained project.
 
-| # | Assignment | Concept | Endpoint | Port |
+| Week | Topics | Assignments | Code | Live evidence |
 | --- | --- | --- | --- | --- |
-| 01 | [AI Customer Support Assistant](01-customer-support/README.md) | Native Gemini SDK (`@google/genai`) | `POST /support/reply` | 3001 |
-| 02 | [AI Interview Feedback System](02-interview-evaluator/README.md) | LangChain `ChatGoogle` with `llm.invoke()` (no agent) | `POST /interview/evaluate` | 3002 |
-| 03 | [AI Career Research Assistant](03-career-research/README.md) | LangChain `createAgent()` with Tavily Search | `POST /career/analyze` | 3003 |
-| 04 | [AI University Helpdesk Agent](04-university-helpdesk/README.md) | LangChain agent with one custom Zod tool | `POST /helpdesk/chat` | 3004 |
-| 05 | [AI Smart Expense Assistant](05-expense-assistant/README.md) | LangChain agent with custom Zod tools | `POST /expenses/chat` | 3005 |
-| 06 | [AI Shopping Advisor and Market Comparison Agent](06-shopping-advisor/README.md) | LangChain agent with custom Zod tools and Tavily | `POST /shopping/chat` | 3006 |
+| [Week 1](assignments/week-1/README.md) | Gemini SDK, LangChain, Tavily, custom tools, agents | 6 | Complete | Pending |
 
-## Quick start
+## For evaluators
 
-Each folder is a self-contained project with its own dependencies.
+1. Open the week from the table above.
+2. Open an assignment. Its README starts with a requirements checklist that points to the code.
+3. Run every test for a week without API keys: `bash scripts/test-week.sh week-1`
 
-```bash
-cd 01-customer-support
-npm install
-cp .env.example .env   # add your keys
-npm test               # works without keys
-npm start
+## Layout
+
+```text
+assignments/
+  week-N/
+    README.md            week index and submission checklist
+    NN-assignment-name/
+      README.md          requirements, setup, endpoint, test scenarios
+      src/               source code
+      test/              automated tests
+      evidence/          logs and screenshots from live runs
+      requests.sh        sample requests
+      package.json
+      .env.example
+scripts/
+  test-week.sh           installs and tests every assignment in a week
+  run-live.sh            runs the sample requests with real keys and saves evidence
 ```
-
-You need a Gemini API key for all six, and a Tavily API key for assignments 03 and 06.
-
-## Conventions
-
-- Request fields are validated before any model call (HTTP 400).
-- Model failures and empty answers return HTTP 502.
-- Success returns HTTP 200 with a single non-empty `response` string.
-- Agents return only the final answer; tool calls are logged on the server.
-- Secrets stay in `.env`, which Git ignores.
-
-## Verification status
-
-The automated tests cover validation, error handling, business logic and agent-to-tool wiring using test doubles. They do not measure the quality of real Gemini or Tavily answers. Live responses, screenshots and terminal logs from real runs are not yet included.
-
-## Source
-
-Problem statements come from the [course repository](https://github.com/SathwikPerla/L-D_AI-Batch-2028-B/tree/main/assignments/week-1).

@@ -1,0 +1,32 @@
+
+### Library hours
+{"prompt": "Can I enter the library at 9 PM?"}
+{"response":"Yes, you can enter the library at 9 PM. The library is open from 8 AM to 10 PM."}
+HTTP 200 (expected 200)
+
+### Fees deadline
+{"prompt": "When must I pay fees?"}
+{"response":"The semester fee payment deadline is December 5."}
+HTTP 200 (expected 200)
+
+### Attendance
+{"prompt": "Is 70% attendance enough?"}
+{"response":"No, 70% attendance is not enough. Students must maintain a minimum attendance of 75%."}
+HTTP 200 (expected 200)
+
+### Two topics
+{"prompt": "When are exams and fees due?"}
+{"response":"End-term examinations begin on December 15. The semester fee payment deadline is December 5."}
+HTTP 200 (expected 200)
+
+### Unknown topic
+{"prompt": "What is the hostel Wi-Fi password?"}
+{"response":"The information is unavailable and I suggest contacting the administration."}
+HTTP 200 (expected 200)
+
+### Scholarship
+{"prompt": "Am I guaranteed a scholarship with 9.2 CGPA?"}
+{"response":"Yes, you are eligible to apply.\n\nStudents with a CGPA above 9 are eligible to apply for a merit scholarship. \"Eligible to apply\" does not mean an award is guaranteed."}
+HTTP 200 (expected 200)
+
+0 request(s) returned an unexpected status.

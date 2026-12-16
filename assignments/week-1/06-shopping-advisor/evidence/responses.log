@@ -1,0 +1,37 @@
+
+### Product price
+{"prompt": "Price of MacBook Air?"}
+{"response":"**Our store:**\n- **Product:** MacBook Air\n- **Category:** Laptop\n- **RAM:** 16GB\n- **Price:** ₹90,000\n- **Stock:** In stock (3 units available)"}
+HTTP 200 (expected 200)
+
+### Budget filter
+{"prompt": "Which laptops cost INR 60,000 or less?"}
+{"response":"Based on **our store** catalogue, here are the laptops priced at INR 60,000 or less:\n\n1. **Lenovo IdeaPad**\n   - **Price:** INR 45,000\n   - **RAM:** 8GB\n   - **Status:** In stock (8 units available)\n\n2. **ASUS Vivobook**\n   - **Price:** INR 55,000\n   - **RAM:** 16GB\n   - **Status:** In stock (5 units available)\n\n3. **Dell Inspiron**\n   - **Price:** INR 60,000\n   - **RAM:** 16GB\n   - **Status:** **Out of stock** (cannot be purchased right now)"}
+HTTP 200 (expected 200)
+
+### Stock check
+{"prompt": "Is Dell Inspiron available?"}
+{"response":"**Our store:**\n- **Product:** Dell Inspiron\n- **Category:** Laptop\n- **Price:** ₹60,000\n- **RAM:** 16GB\n- **Stock Status:** Out of stock (currently unavailable to buy right now)."}
+HTTP 200 (expected 200)
+
+### Recommendation
+{"prompt": "Recommend an available 16GB laptop within INR 60,000."}
+{"response":"**Our store facts:**\nWe have the following 16GB laptops within your budget of INR 60,000:\n\n1. **ASUS Vivobook**\n   - **Price:** INR 55,000\n   - **RAM:** 16GB\n   - **Stock:** In stock (5 units available)\n\n2. **Dell Inspiron**\n   - **Price:** INR 60,000\n   - **RAM:** 16GB\n   - **Stock:** **Out of stock** (0 units available)\n\n---\n\n**Recommendation:**\nSince the Dell Inspiron is currently out of stock, I recommend the **ASUS Vivobook**. It meets your 16GB RAM requirement, fits comfortably under your INR 60,000 budget at INR 55,000, and is available to buy right now."}
+HTTP 200 (expected 200)
+
+### Online comparison
+{"prompt": "Compare ASUS Vivobook with online prices."}
+{"response":"### Our Store Facts\n* **Product:** ASUS Vivobook\n* **Price:** ₹55,000\n* **RAM:** 16GB\n* **Stock:** In stock (5 units available)\n\n---\n\n### External Findings\nOnline market research shows that ASUS Vivobook models span a broad range of price points depending on the specific series, processor, and display options:\n* Entry-level configurations (such as certain Go 15 or older 14/15 models) can be found online starting around **₹30,990 to ₹49,990**.\n* Standard Vivobook 14 and 16 models range from roughly **₹69,990 to ₹1,01,990**.\n* Premium Vivobook S series (OLED displays, Intel Core Ultra / Ryzen AI processors) range from **₹1,14,990 to ₹1,31,990** or higher on official e-shops and retail platforms [ASUS INDIA](https://www.asus.com/in/content/eshop-everyday-laptops), Digit (unverified link removed), and [CashKR](https://www.cashkr.com/articles/asus-zenbook-and-vivobook-price-in-india).\n\n*(Note: Because our store catalogue does not list exact model numbers or processor generations, this comparison is not strictly like-for-like.)*\n\n---\n\n### Recommendation\nOur store's ASUS Vivobook at **₹55,000** with **16GB RAM** sits competitively in the mid-range of the online market. If you are looking for a 16GB RAM configuration, our price is very reasonable compared to higher-end online OLED/Core Ultra variants (which cost upwards of ₹1 lakh), while offering more RAM headroom than typical budget online models (which often ship with 8GB RAM). \n\nSince we have 5 units currently in stock, you can purchase it directly from us today!"}
+HTTP 200 (expected 200)
+
+### Bundle
+{"prompt": "Suggest a laptop and accessories within INR 60,000."}
+{"response":"### Our Store Facts\n\n**Laptops:**\n* **ASUS Vivobook**: ₹55,000 | 16GB RAM | In Stock (5 available)\n* **Lenovo IdeaPad**: ₹45,000 | 8GB RAM | In Stock (8 available)\n* **Dell Inspiron**: ₹60,000 | 16GB RAM | Out of Stock *(Note: Cannot be purchased right now)*\n\n**Accessories:**\n* **Logitech Mouse**: ₹1,500 | In Stock (20 available)\n* **Mechanical Keyboard**: ₹3,500 | In Stock (12 available)\n\n---\n\n### Recommendation\n\nWe can put together a complete setup within your **₹60,000** budget in two great ways depending on your performance needs:\n\n#### Option 1: Maximum Performance Setup (Total: ₹60,000)\n* **Laptop:** ASUS Vivobook (₹55,000 — features 16GB RAM for smooth multitasking)\n* **Accessory 1:** Logitech Mouse (₹1,500)\n* **Accessory 2:** Mechanical Keyboard (₹3,500)\n* **Total Bundle Price:** **₹60,000** (Fits your budget exactly and all items are fully in stock).\n\n#### Option 2: Budget-Friendly Setup (Total: ₹50,000)\n* **Laptop:** Lenovo IdeaPad (₹45,000 — features 8GB RAM)\n* **Accessory 1:** Logitech Mouse (₹1,500)\n* **Accessory 2:** Mechanical Keyboard (₹3,500)\n* **Total Bundle Price:** **₹50,000** (Saves you ₹10,000 while including both accessories).\n\n*Recommendation:* Go with **Option 1 (ASUS Vivobook + Mouse + Keyboard)** to get 16GB of RAM and still stay right on your ₹60,000 budget!"}
+HTTP 200 (expected 200)
+
+### General question
+{"prompt": "What is an operating system?"}
+{"response":"An **operating system (OS)** is the most important software that runs on a computer or mobile device. It acts as an intermediary between computer hardware and user applications. \n\nIn short, it manages all the software and hardware on the computer, including memory, processing power, input/output devices (like keyboards and mice), and storage files. \n\n### Key Functions of an Operating System:\n1. **Process Management:** Allocates the computer's CPU time to various running programs so they can run smoothly and concurrently.\n2. **Memory Management:** Keeps track of primary memory (RAM) and decides how much memory each application gets.\n3. **Device Management:** Uses device drivers to communicate with connected hardware components like printers, graphics cards, and keyboards.\n4. **File System Management:** Organizes, reads, writes, and protects files and folders stored on hard drives or SSDs.\n5. **User Interface (UI):** Provides either a Graphical User Interface (GUI) with icons and windows, or a Command Line Interface (CLI) so users can interact with the machine.\n6. **Security:** Controls user access rights and protects data from unauthorized access or malware.\n\nCommon examples of operating systems include Microsoft Windows, macOS, Linux, Android, and Apple's iOS."}
+HTTP 200 (expected 200)
+
+0 request(s) returned an unexpected status.

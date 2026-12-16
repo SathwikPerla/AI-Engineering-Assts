@@ -1,0 +1,7 @@
+University helpdesk API on http://localhost:3004
+[tool] get_university_information {"topic":"library"}
+[tool] get_university_information {"topic":"fees"}
+[tool] get_university_information {"topic":"attendance"}
+[tool] get_university_information {"topic":"examination"}
+[tool] get_university_information {"topic":"fees"}
+[tool] get_university_information {"topic":"scholarship"}

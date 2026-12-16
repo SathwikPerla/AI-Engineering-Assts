@@ -1,0 +1,9 @@
+Expense assistant API on http://localhost:3005
+[tool] get_total_expenses {}
+[tool] get_category_expenses {"category":"food"}
+[tool] get_expense_breakdown {}
+[tool] get_budget_status {}
+[tool] get_budget_status {"proposedAmount":8000}
+[tool] get_expense_breakdown {}
+[tool] get_category_expenses {"category":"rent"}
+[tool] add_expense {"category":"food","amount":300}

@@ -1,0 +1,11 @@
+Shopping advisor API on http://localhost:3006
+[tool] search_product {"productName":"MacBook Air"}
+[tool] filter_products {"category":"laptop","maxPrice":60000}
+[tool] search_product {"productName":"Dell Inspiron"}
+[tool] filter_products {"category":"laptop","maxPrice":60000,"minRamGB":16}
+[tool] search_product {"productName":"ASUS Vivobook"}
+[tool] web_search {"query":"ASUS Vivobook price India online"}
+[tool] filter_products {"category":"laptop","maxPrice":60000}
+[tool] filter_products {"category":"accessories","maxPrice":60000}
+[tool] calculate_bundle {"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Logitech Mouse","quantity":1},{"productName":"Mechanical Keyboard","quantity":1}],"budget":60000}
+[tool] calculate_bundle {"items":[{"productName":"Lenovo IdeaPad","quantity":1},{"productName":"Mechanical Keyboard","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"budget":60000}

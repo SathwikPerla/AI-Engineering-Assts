@@ -4,12 +4,12 @@ Six Express backends. [Problem statements](https://github.com/SathwikPerla/L-D_A
 
 | # | Assignment | Concept | Endpoint | Port | Live evidence |
 | --- | --- | --- | --- | --- | --- |
-| 01 | [AI Customer Support Assistant](01-customer-support/README.md) | Gemini SDK | `POST /support/reply` | 3001 | [Pending](01-customer-support/evidence/README.md) |
-| 02 | [AI Interview Feedback System](02-interview-evaluator/README.md) | LangChain | `POST /interview/evaluate` | 3002 | [Pending](02-interview-evaluator/evidence/README.md) |
-| 03 | [AI Career Research Assistant](03-career-research/README.md) | Search agent (Tavily) | `POST /career/analyze` | 3003 | [Pending](03-career-research/evidence/README.md) |
-| 04 | [AI University Helpdesk Agent](04-university-helpdesk/README.md) | Custom tool | `POST /helpdesk/chat` | 3004 | [Pending](04-university-helpdesk/evidence/README.md) |
-| 05 | [AI Smart Expense Assistant](05-expense-assistant/README.md) | Multiple tools | `POST /expenses/chat` | 3005 | [Pending](05-expense-assistant/evidence/README.md) |
-| 06 | [AI Shopping Advisor and Market Comparison Agent](06-shopping-advisor/README.md) | Internal and external tools | `POST /shopping/chat` | 3006 | [Pending](06-shopping-advisor/evidence/README.md) |
+| 01 | [AI Customer Support Assistant](01-customer-support/README.md) | Gemini SDK | `POST /support/reply` | 3001 | [Logs](01-customer-support/evidence/README.md) |
+| 02 | [AI Interview Feedback System](02-interview-evaluator/README.md) | LangChain | `POST /interview/evaluate` | 3002 | [Logs](02-interview-evaluator/evidence/README.md) |
+| 03 | [AI Career Research Assistant](03-career-research/README.md) | Search agent (Tavily) | `POST /career/analyze` | 3003 | [Logs](03-career-research/evidence/README.md) |
+| 04 | [AI University Helpdesk Agent](04-university-helpdesk/README.md) | Custom tool | `POST /helpdesk/chat` | 3004 | [Logs](04-university-helpdesk/evidence/README.md) |
+| 05 | [AI Smart Expense Assistant](05-expense-assistant/README.md) | Multiple tools | `POST /expenses/chat` | 3005 | [Logs](05-expense-assistant/evidence/README.md) |
+| 06 | [AI Shopping Advisor and Market Comparison Agent](06-shopping-advisor/README.md) | Internal and external tools | `POST /shopping/chat` | 3006 | [Logs](06-shopping-advisor/evidence/README.md) |
 
 ## Submission checklist
 
@@ -18,13 +18,16 @@ Six Express backends. [Problem statements](https://github.com/SathwikPerla/L-D_A
 | Separate folder for each assignment | Done |
 | Source code, `package.json`, `.gitignore`, `.env.example` | Done |
 | README with setup, run commands and endpoint documentation | Done |
-| At least five tested requests per assignment, with screenshots | **Pending** live run |
-| Terminal logs showing real tool execution | **Pending** live run |
+| At least five tested requests per assignment | Done: see each `evidence/responses.log` |
+| Screenshots of responses | **Pending** |
+| Terminal logs showing real tool execution | Done: see each agent's `evidence/server.log` |
 | No secrets or personal data in commits | Done for the current files |
 
 ## What has been verified
 
-Automated tests cover validation, error handling, business logic and agent-to-tool wiring, using stand-ins for the model and the network. They do not measure real Gemini or Tavily answers.
+- **Automated tests** cover validation, error handling, business logic and agent-to-tool wiring, using stand-ins for the model and the network.
+- **Live run** on 16 December 2026: every sample request was sent to the real Gemini and Tavily APIs, and the answers were reviewed against the expected behaviour.
+- Links in answers that search did not return are replaced with "unverified link removed". This is intentional.
 
 ## Run all tests
 

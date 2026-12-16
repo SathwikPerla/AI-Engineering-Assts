@@ -1,11 +1,12 @@
 # Evidence: AI Smart Expense Assistant
 
-**Status: pending.** No live run has been recorded yet.
+**Status: recorded** on 16 December 2026 against the live APIs with `gemini-3.5-flash-lite`.
+
+8 requests were sent and all returned the expected HTTP status.
 
 | File | Contents |
 | --- | --- |
-| `server.log` | Server output, including `[tool]` lines for agent assignments |
-| `responses.log` | Requests and responses from `requests.sh` |
-| `*.png` | Screenshots of the responses |
+| [`responses.log`](responses.log) | Each scenario with its request, response and status |
+| [`server.log`](server.log) | Server output, including `[tool]` lines showing real tool calls |
 
-See [how to run](../README.md#testing). Check that no API key appears before committing.
+Screenshots are not yet added. AI wording varies between runs. See [how to run](../README.md#testing).

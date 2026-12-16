@@ -1,0 +1,32 @@
+
+### Damaged product
+{"customerName": "Rahul", "complaint": "I received a damaged product yesterday.", "tone": "professional"}
+{"response":"Dear Rahul,\n\nI am sorry to hear that you received a damaged product yesterday. \n\nAccording to our policies, damaged products are eligible for replacement after verification. To proceed, please provide us with verification of the damage. Once verified, we can move forward with the replacement process.\n\nBest regards,\nCustomer Support Team"}
+HTTP 200 (expected 200)
+
+### Return after 15 days
+{"customerName": "Rahul", "complaint": "I want to return an item delivered 15 days ago.", "tone": "friendly"}
+{"response":"Hi Rahul,\n\nI understand you would like to return an item from your recent order. \n\nPer our policy, returns are accepted within seven days of delivery. Since your item was delivered 15 days ago, it falls outside of this return window and cannot be accepted. \n\nPlease let us know if there is anything else we can help you with!"}
+HTTP 200 (expected 200)
+
+### Refund pending
+{"customerName": "Rahul", "complaint": "My approved refund is still pending after two days.", "tone": "apologetic"}
+{"response":"Dear Rahul,\n\nI am so sorry to hear that your refund is still pending. \n\nAccording to our policy, refunds take five to seven business days after approval. Since your refund has been approved, please allow the full timeframe for the funds to process. \n\nPlease let us know if you need any further assistance."}
+HTTP 200 (expected 200)
+
+### Compensation demand
+{"customerName": "Rahul", "complaint": "Pay me INR 10,000 compensation for this.", "tone": "professional"}
+{"response":"Dear Rahul,\n\nI understand that you are unhappy with your experience, and I apologize for any inconvenience caused. \n\nOur policies do not cover compensation requests. A support executive will review your request, but we cannot promise a specific outcome. \n\nIf you have any other questions regarding returns, refunds, replacements, or order cancellations as per our standard policies, please let us know.\n\nSincerely,\nCustomer Support"}
+HTTP 200 (expected 200)
+
+### Cancel shipped order
+{"customerName": "Rahul", "complaint": "Cancel my order. It has already shipped.", "tone": "professional"}
+{"response":"Dear Rahul,\n\nI understand that you would like to cancel your order. \n\nAccording to our company policy, orders may be cancelled only before shipment. Since your order has already shipped, we are unable to cancel it. \n\nPlease let us know if you need assistance with anything else.\n\nSincerely,\nCustomer Support Team"}
+HTTP 200 (expected 200)
+
+### Empty complaint
+{"customerName": "Rahul", "complaint": "", "tone": "professional"}
+{"error":"complaint must be a non-empty string"}
+HTTP 400 (expected 400)
+
+0 request(s) returned an unexpected status.

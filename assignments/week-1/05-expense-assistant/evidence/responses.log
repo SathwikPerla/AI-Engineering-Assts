@@ -1,0 +1,42 @@
+
+### Total spent
+{"prompt": "How much have I spent?"}
+{"response":"You have spent a total of INR 13500 this month."}
+HTTP 200 (expected 200)
+
+### Food
+{"prompt": "How much did I spend on food?"}
+{"response":"You spent 2,200 INR on food."}
+HTTP 200 (expected 200)
+
+### Highest category
+{"prompt": "Which category is highest?"}
+{"response":"The highest spending category is shopping, with a total of 5500 INR."}
+HTTP 200 (expected 200)
+
+### Remaining budget
+{"prompt": "How much budget remains?"}
+{"response":"Your remaining budget is 6500 INR (out of a total budget of 20000 INR, with 13500 INR spent)."}
+HTTP 200 (expected 200)
+
+### Planned purchase
+{"prompt": "Can I spend another INR 8,000?"}
+{"response":"Your current budget is INR 20,000, and you have spent INR 13,500, leaving a remaining balance of INR 6,500. \n\nIf you spend another INR 8,000, it would exceed your remaining balance by INR 1,500 (leaving a remaining balance after the purchase of INR -1,500). Therefore, you cannot spend INR 8,000 without exceeding your budget."}
+HTTP 200 (expected 200)
+
+### Saving advice
+{"prompt": "How can I reduce expenses?"}
+{"response":"Here is your expense breakdown, ordered from highest to lowest:\n\n- Shopping: INR 5500\n- Food: INR 2200\n- Entertainment: INR 2200\n- Travel: INR 1800\n- Utilities: INR 1800\n\n**Suggestions for reducing expenses:**\n- Since **shopping** is your highest expense at INR 5500, you could look for ways to cut back on non-essential purchases in this category.\n- **Food** and **entertainment** both stand at INR 2200. Reducing dining out or leisure activities could help lower these amounts.\n- **Travel** and **utilities** are both at INR 1800, which are your lowest spending categories."}
+HTTP 200 (expected 200)
+
+### Unknown category
+{"prompt": "How much did I spend on rent?"}
+{"response":"You have no records for rent."}
+HTTP 200 (expected 200)
+
+### Add expense (bonus)
+{"prompt": "Add an expense of 300 for food.", "allowWrite": true}
+{"response":"Added 300 for food."}
+HTTP 200 (expected 200)
+
+0 request(s) returned an unexpected status.

@@ -7,6 +7,7 @@ import { createTools } from "./tools.js";
 const SYSTEM_PROMPT = `You are a personal expense assistant. All amounts are in INR, for one month.
 
 - Get every figure from the tools. Never calculate or guess amounts yourself.
+  Do not add or combine figures, even in suggestions. Quote only numbers a tool returned.
 - Call several tools when a question has several parts.
 - If a category has no records, say so.
 - Base saving suggestions on the breakdown, and label them as suggestions.

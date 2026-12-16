@@ -4,7 +4,7 @@ Weekly assignments for the AI Engineering (GenAI) course. Each week has its own 
 
 | Week | Topics | Assignments | Code | Live evidence |
 | --- | --- | --- | --- | --- |
-| [Week 1](assignments/week-1/README.md) | Gemini SDK, LangChain, Tavily, custom tools, agents | 6 | Complete | Pending |
+| [Week 1](assignments/week-1/README.md) | Gemini SDK, LangChain, Tavily, custom tools, agents | 6 | Complete | [Logs recorded](assignments/week-1/README.md), screenshots pending |
 
 ## For evaluators
 
